@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>2211102244_Muhammad Ardhito</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="./js/script.js"></script>
+</head>
+
+<body>
+    <!--navbar-->
+    <div class="navbar">
+        <a href="#">HOME</a>
+        <a href="#">STRATEGY</a>
+        <a href="#">SOLUSI</a>
+        <a href="#">MARKETING</a>
+        <a href="#">WORKSHOP</a>
+        <a href="#">OUR WORK</a>
+        <a href="#">PRODUK</a>
+        <a href="#">PARTNER</a>
+        <a href="#">INSPIRASI</a>
+        <a href="#">FAQ</a>
+    </div>
+
+    <!--box dan isi-->
+    <div class="grid-container">
+        <div class="grid-item green" id="analyticBtn" style="cursor: pointer">
+            <img src="./asset/analytic.png" alt="Analytic" class="icon" /> Analytic
+        </div>
+        <div class="grid-item orange">
+            <img src="./asset/creative.png" alt="Creative" class="icon" /> Creative
+        </div>
+        <div class="grid-item red">
+            <img src="./asset/development.png" alt="Development" class="icon" />
+            Development
+        </div>
+        <div class="grid-item blue">
+            <img src="./asset/marketing.png" alt="Marketing" class="icon" />
+            Marketing
+        </div>
+        <div class="grid-item yellow" id="mediaBtn" style="cursor: pointer" ;>
+            <img src="./asset/media.png" alt="Media" class="icon" /> Media
+        </div>
+        <div class="grid-item darkgreen">
+            <img src="./asset/optimization.png" alt="Optimization" class="icon" />
+            Optimization
+        </div>
+    </div>
+
+    <!-- Ikon toggle tema di pojok kanan bawah -->
+    <div id="theme-switcher">
+        <img id="theme-icon" src="./asset/light.png" alt="Toggle Theme" />
+    </div>
+    <!-- Form untuk kalkulator -->
+    <div id="analyticForm" style="display: none">
+        <h2>Hitung Jumlah Bilangan Ganjil</h2>
+
+        <input type="number" id="minVal" class="form-input" placeholder="Nilai Minimum" />
+        <input type="number" id="maxVal" class="form-input" placeholder="Nilai Maksimum" />
+
+        <div class="button-group">
+            <button id="calculateOddSum" class="btn hitung">Hitung</button>
+            <button id="resetForm" class="btn reset">Reset</button>
+        </div>
+
+        <p id="result" class="hasil"></p>
+        <button id="backBtn" class="btn back">Kembali</button>
+    </div>
+
+    <!-- Media Content -->
+    <div id="mediaContent" style="display: none; margin-top: 30px;">
+        <div id="mediaText">
+            <p>
+                TRIBUNNEWS.COM, JAKARTA– Majelis Hakim Pengadilan Tindak Pidana Korupsi (Tipikor) Palembang menjatuhkan
+                vonis 6 tahun penjara kepada Nehemia Indrajaya, Direktur PT Truba Engineering Indonesia, dalam perkara
+                dugaan korupsi proyek retrofit sistem sootblowing PLTU Bukit Asam di PT PLN Unit Induk Pembangkitan
+                Sumatera Bagian Selatan.
+
+                Namun, kuasa hukum Nehemia menilai, putusan tersebut dianggap tidak mencerminkan fakta-fakta hukum yang
+                terungkap selama persidangan.
+
+                “Kami melihat dari putusan hakim kemarin itu jauh sekali dari fakta-fakta hukum yang terungkap di dalam
+                persidangan. Putusan itu seolah-olah hanya membenarkan apa yang disampaikan jaksa dalam tuntutannya,”
+                ujar Kuasa Hukum Nehemia, Wa Ode Nur Zainab, Selasa (15/4/2025).
+
+                Soal perhitungan kerugian Negara misalnya, menurut Wa Ode, nilai proyek retrofit sebesar Rp74 miliar
+                yang dicantumkan dalam kontrak tidak sepenuhnya diterima oleh PT Truba. Sehingga jelas sangat keliru apa
+                yang disampaikan hakim.
+
+                “Uang yang dikirim ke rekening PT Truba hanya sekitar Rp67 miliar setelah dipotong PPN 10 persen oleh
+                PLN sebagai pihak wajib pungut," katanya.
+
+                Sementara cara menghitung kerugian negara versi Komisi Pemberantasan Korupsi (KPK) disebut bayar Rp74
+                miliar, yang artinya pajak yang tadi dianggap sebagai keuntungan PT Truba. Padahal, pajak tersebut tidak
+                pernah diberikan kepada PT Truba karena sudah dipotong langsung oleh PLN.
+
+                "Ini jelas fakta hukum terang-benderang yang salah. Angkanya dalam Kontrak adalah Rp74 miliar , tapi
+                yang dikirim kan hanya Rp67 miliar. Jadi menghitung kerugian negara dari angka 74 milyar, Ini kan sudah
+                jelas keliru. Ini angka tidak bisa dimanipulasi karena fakta hukumnya demikian," ujarnya.
+
+                Selain itu, ada dana sekitar Rp3 miliar yang disebut sebagai biaya pemeliharaan pekerjaan Retrofit.
+
+                Menurut Wa Ode, juga tidak dihitung. Ada juga soal denda keterlambatan pun langsung dipotong oleh PLN,
+                bukan diterima PT Truba. Namun, malah dianggap sebagai keuntungan PT Truba.
+
+                "Biaya keterlambatan itu tak pernah dikirim kepada PT Truba, jadi dipotong langsung oleh PLN. Nah, ini
+                dianggap sebagai keuntungan PT Truba, kan keliru cara hitungnya," tuturnya.
+
+                Selanjutnya ada juga pekerjaan komisioning yang dilakukan PT Austindo Prima Daya Abadi senilai Rp2,2
+                miliar.
+
+                Di situ jelas merupakan pengeluaran yang nyata, karena ada faktur pajak dan sebagainya. Namun, ini juga
+                tidak dihitung.
+
+                "Jadi maksud saya kekeliruan yang terjadi pada penuntutan itu diadopsi di dalam putusan hakim. Itu
+                pertama terkait yang kata mereka kerugian negara, padahal tidak nyata dan tidak pasti jumlahnya,"
+                ujarnya.
+
+                Wa Ode juga menyesalkan tidak digunakannya Undang-Undang Nomor 1 Tahun 2025 tentang BUMN sebagai
+                pertimbangan hukum. Padahal, dalam UU tersebut ditegaskan bahwa kerugian BUMN bukan menjadi kerugian
+                negara.
+            </p>
+        </div>
+
+        <button id="backMediaBtn" class="btn back">Kembali</button>
+    </div>
+
+    <!-- Margin Control -->
+    <div id="margin-control" style="display: none;">
+        <img id="margin-icon" src="./asset/margin1.png" alt="Ubah Margin" />
+    </div>
+
+    <!--Watermark-->
+    <div class="watermark">2211102235 MUHAMMAD ARDHITO</div>
+</body>
+
+</html>
